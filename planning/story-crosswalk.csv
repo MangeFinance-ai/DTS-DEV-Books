@@ -1,0 +1,24 @@
+planning_key,servicenow_number,servicenow_status,sprint,points,squad,repo,service,branch,merge_target,depends_on,title
+STRY0010022,STRY0010022,exists in ServiceNow,1,2,finance,DTS-DEV-Books,ledger,feat/s1/ledger/stry0010022,integration/pi1-s1,,Accounting enablement: AR/AP to GL
+STRY0020009,STRY0020009,exists in ServiceNow,1,2,finance,DTS-DEV-Books,books,feat/s1/books/stry0020009,integration/pi1-s1,STRY0010021;STRY0010022,AR invoice ADLC pilot G1–G3
+STRY0020042,STRY0020042,exists in ServiceNow,1,1,finance,DTS-DEV-Books,books,feat/s1/books/stry0020042,integration/pi1-s1,STRY0010021,AR-01 shared contact model — database validation
+STRY0020041,STRY0020041,exists in ServiceNow,1,3,finance,DTS-DEV-Books,books,feat/s1/books/stry0020041,integration/pi1-s1,STRY0020009,Money In and Money Out shared prototype
+STRY0020069,STRY0020069,exists in ServiceNow,1,3,finance,DTS-DEV-Books,books,feat/s1/books/stry0020069,integration/pi1-s1,STRY0010022;STRY0020009;STRY0020042;STRY0020041,"AR invoice UI, templates and allocation foundation"
+STRY0020070,STRY0020070,exists in ServiceNow,1,3,finance,DTS-DEV-Books,books,feat/s1/books/stry0020070,integration/pi1-s1,STRY0020042;STRY0020041;STRY0020068,"AP, inventory and order-management foundation"
+STRY0020017,STRY0020017,exists in ServiceNow,1,3,finance,DTS-DEV-Books,books,feat/s1/books/stry0020017,Review only,STRY0020071,Payroll home and setup UI consolidation review
+STRY0010024,STRY0010024,exists in ServiceNow,2,3,finance,DTS-DEV-Books,ledger,feat/s2/ledger/stry0010024,integration/pi1-s2,STRY0020068,Retrieve and persist authorized FX rates
+N-LEAD,,"CREATE in ServiceNow first, then record the number",2,5,finance,DTS-DEV-Books,books,feat/s2/books/n-lead,integration/pi1-s2,STRY0020042;N-SCOPE;STRY0020086-S2;STRY0020067-S2,Lead to customer and contract handoff
+N-GL,,"CREATE in ServiceNow first, then record the number",2,8,finance,DTS-DEV-Books,ledger,feat/s2/ledger/n-gl,integration/pi1-s2,STRY0010022;N-SCOPE;STRY0020086-S2;N-SEED;N-CICD,Shared accounting engine and posting integrity
+N-TAX,,"CREATE in ServiceNow first, then record the number",2,5,finance,DTS-DEV-Books,books,feat/s2/books/n-tax,integration/pi1-s2,N-SEED,Effective-dated US sales/use and India GST/TDS setup
+STRY0020047,STRY0020047,exists in ServiceNow,2,3,finance,DTS-DEV-Books,ledger,feat/s2/ledger/stry0020047,integration/pi1-s2,STRY0020086;STRY0020068;N-GL,"Reconciliation, close and report UI"
+STRY0020069-S2,,"CREATE in ServiceNow first, then record the number",2,6,finance,DTS-DEV-Books,books,feat/s2/books/stry0020069-s2,integration/pi1-s2,STRY0020069;N-GL;N-TAX,"AR invoice UI, templates and allocation foundation — Sprint 2 integration & evidence"
+STRY0020070-S2,,"CREATE in ServiceNow first, then record the number",2,8,finance,DTS-DEV-Books,books,feat/s2/books/stry0020070-s2,integration/pi1-s2,STRY0020070;N-GL;N-TAX,"AP, inventory and order-management foundation — Sprint 2 integration & evidence"
+N-AP,,"CREATE in ServiceNow first, then record the number",2,5,finance,DTS-DEV-Books,books,feat/s2/books/n-ap,integration/pi1-s2,STRY0020070;N-GL;N-TAX;STRY0020070-S2,Procure-to-pay and expense lifecycle
+N-AR,,"CREATE in ServiceNow first, then record the number",2,5,finance,DTS-DEV-Books,books,feat/s2/books/n-ar,integration/pi1-s2,STRY0020042;STRY0020069;N-LEAD;N-GL;N-TAX;STRY0020069-S2,Order-to-cash and customer payment allocation
+N-REPORT,,"CREATE in ServiceNow first, then record the number",4,8,finance,DTS-DEV-Books,reporting,feat/s4/reporting/n-report,integration/pi1-s4,N-GL;N-OPEN;STRY0020047;N-AP;N-AR;N-INVENTORY;N-PAY;N-OUTBOX,Financial statements and close workbench
+N-TELEMETRY,,"CREATE in ServiceNow first, then record the number",4,5,finance,DTS-DEV-Books,reporting,feat/s4/reporting/n-telemetry,integration/pi1-s4,STRY0020036;N-LICENSE,Privacy-aware product intelligence
+N-FX,,"CREATE in ServiceNow first, then record the number",4,8,finance,DTS-DEV-Books,ledger,feat/s4/ledger/n-fx,integration/pi1-s4,STRY0010024;N-GL;N-REPORT,Multi-entity FX and consolidation
+N-KPI,,"CREATE in ServiceNow first, then record the number",4,5,finance,DTS-DEV-Books,reporting,feat/s4/reporting/n-kpi,integration/pi1-s4,STRY0020019-S2;N-TIME;N-LMS;N-EXIT;N-REPORT;N-FX,Role dashboards and industry KPI catalog
+N-BANK,,"CREATE in ServiceNow first, then record the number",5,8,finance,DTS-DEV-Books,banking,feat/s5/banking/n-bank,integration/pi1-s5,STRY0020011;STRY0020011-S2;N-GL;N-OUTBOX,Connected banking adapter and authorized account linking
+N-PAYMENT,,"CREATE in ServiceNow first, then record the number",5,8,finance,DTS-DEV-Books,banking,feat/s5/banking/n-payment,integration/pi1-s5,N-SCOPE;N-AP;N-PAY;N-BANK,Payment execution and bank detail controls
+N-RECON,,"CREATE in ServiceNow first, then record the number",5,8,finance,DTS-DEV-Books,banking,feat/s5/banking/n-recon,integration/pi1-s5,N-AP;N-AR;N-PAY;N-FX;N-BANK;N-PAYMENT,Automatic bank reconciliation and exceptions

@@ -1,0 +1,4356 @@
+[
+  {
+    "function": "mfin.fn_mfin_account_by_code",
+    "args": "p_legal_entity_id uuid, p_sample_account_id uuid, p_code text",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930231000_mfin_gl_posting.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_account_class",
+    "args": "p_type text",
+    "returns": "text",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930232000_mfin_reporting_and_dashboard.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_account_hierarchy_guard",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "migration",
+    "defined_in": "20260930239000_mfin_master_data_integrity.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_aging_bucket",
+    "args": "p_days int",
+    "returns": "text",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930232000_mfin_reporting_and_dashboard.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_allocate_payment",
+    "args": "\"p_payload\" \"jsonb\"",
+    "returns": "\"jsonb\"",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MO_PAYMENT"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_allocate_payment_many",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930239000_mfin_master_data_integrity.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_allocate_receipt",
+    "args": "\"p_payload\" \"jsonb\"",
+    "returns": "\"jsonb\"",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_PAYMENT"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_allocate_receipt_many",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930239000_mfin_master_data_integrity.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_ap_invoice_one_time_supplier",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "20261109110000_mfin_other_vendor_one_time_supplier_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_assert_entity_alignment",
+    "args": "\"p_legal_entity_id\" \"uuid\", \"p_entity\" \"text\", \"p_id\" \"uuid\"",
+    "returns": "\"void\"",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_assert_functional_currency",
+    "args": "",
+    "returns": "\"trigger\"",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_assert_payload_keys",
+    "args": "\"p_payload\" \"jsonb\", \"p_allowed\" \"text\"[], \"p_what\" \"text\"",
+    "returns": "\"void\"",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_assert_tenant_fk",
+    "args": "\"p_organization_id\" bigint, \"p_entity\" \"text\", \"p_id\" \"uuid\"",
+    "returns": "\"void\"",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_gl_balance",
+    "args": "p_bank_account_id uuid, p_book_id uuid, p_as_of date default current_date",
+    "returns": "numeric",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_BANK_ACCOUNT"
+    ],
+    "privileges_checked": [
+      "READ"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_p7a_01_bank_reconciliation_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_add_prestart_item",
+    "args": "p_reconciliation_id uuid, p_item_date date, p_amount numeric, p_reference text, p_note text",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c12_01_recon_workflow_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_approve",
+    "args": "p_reconciliation_id uuid, p_expected_version int default null",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [
+      "APPROVE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c12b_01_approval_line_marking_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_auto_match",
+    "args": "p_reconciliation_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c12_01_recon_workflow_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_certificate",
+    "args": "p_reconciliation_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c12_01_recon_workflow_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_clear_exception",
+    "args": "p_reconciliation_id uuid, p_statement_line_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c12_01_recon_workflow_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_confirm_suggestion",
+    "args": "p_reconciliation_id uuid, p_match_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c12_01_recon_workflow_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_history",
+    "args": "p_reconciliation_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_p06g2_01_recon_history_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_is_first",
+    "args": "p_bank_account_id uuid, p_period_end date",
+    "returns": "boolean",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c12_01_recon_workflow_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_line_in_pool",
+    "args": "p_r mfin.bank_reconciliation, p_statement_line_id uuid",
+    "returns": "boolean",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c12_01_recon_workflow_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_lock",
+    "args": "p_reconciliation_id uuid, p_org bigint, p_status text, p_expected_version int default null",
+    "returns": "mfin.bank_reconciliation",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c12_01_recon_workflow_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_mark_statement",
+    "args": "p_reconciliation_id uuid, p_actor uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c12b_01_approval_line_marking_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_match",
+    "args": "p_reconciliation_id uuid, p_statement_line_id uuid, p_gl_line_id uuid default null, p_prestart_item_id uuid default null",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c12_01_recon_workflow_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_matches",
+    "args": "p_reconciliation_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_b1_01_recon_matches_read_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_reject",
+    "args": "p_reconciliation_id uuid, p_note text, p_expected_version int default null",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [
+      "APPROVE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c12_01_recon_workflow_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_report",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c13_01_reports_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_set_exception",
+    "args": "p_reconciliation_id uuid, p_statement_line_id uuid, p_disposition text, p_note text, p_journal_entry_id uuid default null",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c12b_01_approval_line_marking_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_start",
+    "args": "p_bank_account_id uuid, p_statement_id uuid, p_period_end date, p_auto_confirm_level text default 'HIGH_ONLY'",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c11_01_matching_engine_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_submit",
+    "args": "p_reconciliation_id uuid, p_expected_version int default null",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c12_01_recon_workflow_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_summary",
+    "args": "p_reconciliation_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c12_01_recon_workflow_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_unmatch",
+    "args": "p_reconciliation_id uuid, p_match_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c12_01_recon_workflow_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_bank_recon_void_prestart_item",
+    "args": "p_reconciliation_id uuid, p_prestart_item_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c12_01_recon_workflow_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_batch_for",
+    "args": "p_org bigint, p_book uuid, p_date date, p_module text, p_actor uuid",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_batch_review_summary",
+    "args": "p_batch_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BATCH"
+    ],
+    "privileges_checked": [
+      "APPROVE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_jb_01_batch_review_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_clean_organization_probe",
+    "args": "p_organization_id bigint",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261015100000_mfin_s3_onboarding_naming_demo.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_close_period",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_PERIOD"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "migration",
+    "defined_in": "20261013190000_mfin_fiscal_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_collections_summary",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_COLLECTIONS"
+    ],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930232000_mfin_reporting_and_dashboard.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_create_ap_credit_note",
+    "args": "p_header jsonb, p_lines jsonb",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MO_INVOICE"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_create_ap_invoice",
+    "args": "\"p_header\" \"jsonb\", \"p_lines\" \"jsonb\"",
+    "returns": "\"uuid\"",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MO_INVOICE"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_create_ap_invoice_core",
+    "args": "p_header jsonb, p_lines jsonb",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MO_INVOICE"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "migration",
+    "defined_in": "20261007210000_uuid_native_mfin.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_create_ar_credit_note",
+    "args": "p_header jsonb, p_lines jsonb",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_INVOICE"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_create_ar_invoice",
+    "args": "\"p_header\" \"jsonb\", \"p_lines\" \"jsonb\"",
+    "returns": "\"uuid\"",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_INVOICE"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_create_ar_invoice_core",
+    "args": "p_header jsonb, p_lines jsonb",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_INVOICE"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "migration",
+    "defined_in": "20261007210000_uuid_native_mfin.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_create_ar_invoice_held",
+    "args": "p_header jsonb, p_lines jsonb",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261109111000_mfin_ar_invoice_held_create.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_create_bank_transfer",
+    "args": "p_header jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_TRANSFER"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_p5_01_bank_transfer_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_create_manual_journal",
+    "args": "p_header jsonb, p_lines jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930239000_mfin_master_data_integrity.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_create_manual_journal_core",
+    "args": "p_header jsonb, p_lines jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_JOURNAL"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "migration",
+    "defined_in": "20261013190000_mfin_fiscal_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_create_payment",
+    "args": "\"p_payload\" \"jsonb\"",
+    "returns": "\"uuid\"",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MO_PAYMENT"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_create_payment_core",
+    "args": "p_payload jsonb",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MO_PAYMENT"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "migration",
+    "defined_in": "20261007210000_uuid_native_mfin.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_create_receipt",
+    "args": "\"p_payload\" \"jsonb\"",
+    "returns": "\"uuid\"",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_PAYMENT"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_create_receipt_core",
+    "args": "p_payload jsonb",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_PAYMENT"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "migration",
+    "defined_in": "20261007210000_uuid_native_mfin.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_crosswalk_json",
+    "args": "p_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b2_01_account_crosswalk_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_crosswalk_list",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b2_01_account_crosswalk_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_crosswalk_review_queue",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b2_01_account_crosswalk_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_crosswalk_save",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b2_01_account_crosswalk_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_customer_statement",
+    "args": "p_customer_id uuid, p_date_from date default null, p_date_to date default current_date",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_STATEMENT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_p4_01_customer_statement_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_dashboard_summary",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_DASHBOARD"
+    ],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_document_folder_create",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_DOC_VAULT"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c10b_01_download_grants_and_vault_folders_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_document_folder_list",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_DOC_VAULT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c10b_01_download_grants_and_vault_folders_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_document_folder_rename",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_DOC_VAULT"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c10b_01_download_grants_and_vault_folders_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_document_folder_soft_delete",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_DOC_VAULT"
+    ],
+    "privileges_checked": [
+      "DELETE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c10b_01_download_grants_and_vault_folders_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_document_header_guard",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930239000_mfin_master_data_integrity.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_document_line_guard",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930239000_mfin_master_data_integrity.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_document_list",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_DOC_VAULT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c10_01_document_vault_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_document_move",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_DOC_VAULT"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c10b_01_download_grants_and_vault_folders_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_document_register",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_DOC_VAULT"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c10_01_document_vault_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_document_soft_delete",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_DOC_VAULT"
+    ],
+    "privileges_checked": [
+      "DELETE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c10_01_document_vault_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_document_vault_limits",
+    "args": "",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c10_01_document_vault_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_ensure_currency",
+    "args": "p_currency_code text, p_actor uuid",
+    "returns": "text",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930230500_mfin_tenant_default_data.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_ensure_fiscal_years",
+    "args": "p_legal_entity_id uuid, p_through date, p_actor uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261013190000_mfin_fiscal_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_ensure_fiscal_years_from",
+    "args": "p_legal_entity_id uuid, p_from date, p_actor uuid",
+    "returns": "integer",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930236000_mfin_go_live.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_ensure_opening_equity_account",
+    "args": "p_legal_entity_id uuid, p_actor uuid",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930236000_mfin_go_live.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_ensure_other_vendor",
+    "args": "p_payload jsonb",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MO_INVOICE"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "proposal",
+    "defined_in": "20261109110000_mfin_other_vendor_one_time_supplier_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_general_ledger",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_LEDGER"
+    ],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930232000_mfin_reporting_and_dashboard.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_get_journal_entry",
+    "args": "p_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_JOURNAL"
+    ],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930232000_mfin_reporting_and_dashboard.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_get_posting_batch",
+    "args": "p_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BATCH"
+    ],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930232000_mfin_reporting_and_dashboard.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_gl_lines",
+    "args": "p_book uuid, p_from date, p_to date",
+    "returns": "table (entry_id uuid, line_id uuid, journal_date date, journal_number text, line_number int, account_id uuid, account_code text, account_name text, account_type text, account_class text, description text, debit numeric, credit numeric, customer_id uuid, vendor_id uuid, project_id uuid)",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930232000_mfin_reporting_and_dashboard.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_account",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930235000_mfin_security_hardening.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_account_crosswalk",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b2_01_account_crosswalk_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_account_crosswalk_no_delete",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b2_01_account_crosswalk_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_accounting_period",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [
+      "DELETE"
+    ],
+    "source": "migration",
+    "defined_in": "20260930235000_mfin_security_hardening.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_allocation",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_bank_reconciliation_immutable",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_p7a_01_bank_reconciliation_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_bank_statement_locked",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_p7a_01_bank_reconciliation_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_billing_document_project",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261015120000_mfin_project_hierarchy_type_budgets.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_document_folder_active",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c10b_01_download_grants_and_vault_folders_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_document_folder_no_delete",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c10b_01_download_grants_and_vault_folders_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_document_no_delete",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c10_01_document_vault_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_document_period",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c16_1_01_document_period_covers_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_document_sequence",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [
+      "DELETE"
+    ],
+    "source": "migration",
+    "defined_in": "20260930235000_mfin_security_hardening.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_fiscal_year_status",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261013190000_mfin_fiscal_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_import_mapping_no_delete",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b1_01_import_presets_and_mappings_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_import_mapping_shape",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b1_01_import_presets_and_mappings_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_import_stage_no_delete",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14_01_import_center_staged_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_journal_entry_immutable",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [
+      "DELETE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_p2_04_posted_journal_immutability_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_journal_entry_line_immutable",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [
+      "DELETE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_p2_04_posted_journal_immutability_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_journal_period",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261013190000_mfin_fiscal_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_legal_entity",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930235000_mfin_security_hardening.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_migration_lock",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c16_3_01_migration_run_commit_lock_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_migration_no_delete",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b4_01_migration_wizard_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_period_status",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261013190000_mfin_fiscal_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_posting_batch_review_immutable",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [
+      "DELETE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_p6_01_posting_batch_review_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_posting_date",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b7a_01_posting_date_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_project_hierarchy",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261015120000_mfin_project_hierarchy_type_budgets.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_recon_adjustment_alignment",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_p7a_01_bank_reconciliation_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_recon_adjustment_immutable",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_p7a_01_bank_reconciliation_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_recon_event_immutable",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [
+      "DELETE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_p7a_01_bank_reconciliation_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_recon_event_org",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_p7a_01_bank_reconciliation_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_recon_match_alignment",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_p7a_01_bank_reconciliation_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_recon_match_immutable",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_p7a_01_bank_reconciliation_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_guard_recon_prestart_item",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [
+      "DELETE",
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c12_01_recon_workflow_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_has_privilege",
+    "args": "p_organization_id bigint, p_interface_codes text[], p_privilege_code text DEFAULT 'READ'::text",
+    "returns": "boolean",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261007210000_uuid_native_mfin.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_bool",
+    "args": "p text",
+    "returns": "boolean",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930234000_mfin_import.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_center_content_hash",
+    "args": "p_norm jsonb",
+    "returns": "text",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14_01_import_center_staged_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_center_core_patch",
+    "args": "",
+    "returns": "table (ord int, old_text text, new_text text)",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c14_01_import_center_staged_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_center_field_spec",
+    "args": "p_type text",
+    "returns": "table (field_key text, required boolean, max_length integer, kind text)",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b3_01_opening_tb_staged_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_center_gate",
+    "args": "p_type text",
+    "returns": "bigint",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c14_01_import_center_staged_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_center_job_json",
+    "args": "p_job uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b3_01_opening_tb_staged_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_center_job_params",
+    "args": "p_type text, p_payload jsonb, p_org bigint",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b4_01_migration_wizard_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_center_normalise",
+    "args": "p_rows jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14_01_import_center_staged_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_center_refuse",
+    "args": "p_job uuid, p_type text, p_code text, p_message text, p_detail jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14_01_import_center_staged_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_center_screen",
+    "args": "p_type text",
+    "returns": "text",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_JOURNAL",
+      "MFIN_ADM_COA",
+      "MFIN_ADM_PROJECT",
+      "MFIN_MI_CUSTOMER",
+      "MFIN_MI_INVOICE",
+      "MFIN_MO_INVOICE",
+      "MFIN_MO_VENDOR"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b3_01_opening_tb_staged_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_commit",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b3_01_opening_tb_staged_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_context",
+    "args": "",
+    "returns": "boolean",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930239000_mfin_master_data_integrity.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_discard",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14_01_import_center_staged_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_field_spec",
+    "args": "p_entity text",
+    "returns": "table (field_key text, required boolean, max_length integer, kind text)",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930236000_mfin_go_live.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_issue",
+    "args": "p_code text, p_field text, p_message text",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930234000_mfin_import.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_jobs",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14_01_import_center_staged_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_mapping_delete",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b1_01_import_presets_and_mappings_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_mapping_json",
+    "args": "p_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b1_01_import_presets_and_mappings_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_mapping_problems",
+    "args": "p_type text, p_mapping jsonb, p_transforms jsonb",
+    "returns": "text[]",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b3_01_opening_tb_staged_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_mapping_save",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b1_01_import_presets_and_mappings_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_mappings",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b1_01_import_presets_and_mappings_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_presets",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b1_01_import_presets_and_mappings_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_preview",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14_01_import_center_staged_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_run",
+    "args": "p_entity text, p_file_name text, p_rows jsonb, p_dry_run boolean default false",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930239000_mfin_master_data_integrity.sql",
+    "grants": [
+      "authenticated",
+      "service_role"
+    ],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_stage",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b3_01_opening_tb_staged_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_tb_check",
+    "args": "p_org bigint, p_book uuid, p_as_of date, p_rows jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b3_01_opening_tb_staged_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_import_template",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b3_01_opening_tb_staged_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_is_active_app_user",
+    "args": "",
+    "returns": "boolean",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_issue_credit_note",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_INVOICE",
+      "MFIN_MO_INVOICE"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "20261109100000_mfin_credit_note_draft_issue_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_issue_document_number",
+    "args": "\"p_organization_id\" bigint, \"p_legal_entity_id\" \"uuid\", \"p_document_type_code\" \"text\", \"p_fiscal_year_id\" \"uuid\"",
+    "returns": "\"text\"",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_journal_entry_json",
+    "args": "p_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930232000_mfin_reporting_and_dashboard.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_legal_entity_currency_guard",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "migration",
+    "defined_in": "20260930239000_mfin_master_data_integrity.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_list_collections",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_COLLECTIONS"
+    ],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930232000_mfin_reporting_and_dashboard.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_list_expenses",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MO_EXPENSE"
+    ],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_list_journal_entries",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_JOURNAL"
+    ],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930232000_mfin_reporting_and_dashboard.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_list_posting_batches",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BATCH"
+    ],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930232000_mfin_reporting_and_dashboard.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_log_audit_event",
+    "args": "p_event_type text, p_entity_type text, p_entity_id uuid, p_detail jsonb default '{}'::jsonb",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_p2_02_audit_event_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_migration_amount",
+    "args": "p_value jsonb, p_what text",
+    "returns": "numeric",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b4_01_migration_wizard_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_migration_book_locked",
+    "args": "p_book uuid",
+    "returns": "boolean",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b5_01_migration_signoff_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_migration_compare",
+    "args": "p_query jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b4_01_migration_wizard_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_migration_compare_core",
+    "args": "p_run uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b4_01_migration_wizard_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_migration_complete",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [
+      "APPROVE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c14b5_01_migration_signoff_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_migration_get",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b4_01_migration_wizard_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_migration_reopen",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [
+      "APPROVE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_c14b5_01_migration_signoff_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_migration_run_for",
+    "args": "p_run uuid, p_org bigint, p_lock boolean",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b4_01_migration_wizard_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_migration_run_json",
+    "args": "p_run uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b4_01_migration_wizard_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_migration_set_source_tb",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b4_01_migration_wizard_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_migration_start",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b4_01_migration_wizard_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_migration_update",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c14b4_01_migration_wizard_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_next_journal_number",
+    "args": "p_org bigint, p_prefix text, p_date date",
+    "returns": "text",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930236000_mfin_go_live.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_norm_text",
+    "args": "p text",
+    "returns": "text",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930239000_mfin_master_data_integrity.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_normalize_master_data",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930239000_mfin_master_data_integrity.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_notify_bank_reconciliation_event",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON"
+    ],
+    "privileges_checked": [
+      "APPROVE"
+    ],
+    "source": "proposal",
+    "defined_in": "admin_03_notifications_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_on_organization_application_grant",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "migration",
+    "defined_in": "20260930230500_mfin_tenant_default_data.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_oob_account_spec",
+    "args": "",
+    "returns": "TABLE",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated",
+      "service_role"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_oob_code_value_spec",
+    "args": "",
+    "returns": "TABLE(\"list_code\" \"text\", \"list_name\" \"text\", \"value_code\" \"text\", \"value_label\" \"text\", \"display_order\" integer, \"country_code\" \"text\")",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated",
+      "service_role"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_oob_country_currency_spec",
+    "args": "",
+    "returns": "table (country_code text, currency_code text)",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930230500_mfin_tenant_default_data.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_oob_currency_spec",
+    "args": "",
+    "returns": "table (currency_code text, currency_name text, currency_symbol text, decimal_places integer)",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930230500_mfin_tenant_default_data.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_oob_document_type_spec",
+    "args": "",
+    "returns": "TABLE(\"document_type_code\" \"text\", \"prefix\" \"text\")",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated",
+      "service_role"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_oob_payment_term_spec",
+    "args": "",
+    "returns": "TABLE(\"term_code\" \"text\", \"term_name\" \"text\", \"due_days\" integer)",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated",
+      "service_role"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_oob_service_item_spec",
+    "args": "",
+    "returns": "TABLE(\"item_code\" \"text\", \"item_name\" \"text\", \"unit_code\" \"text\", \"billing_model_code\" \"text\", \"revenue_code\" \"text\", \"cogs_code\" \"text\", \"project_required\" boolean)",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated",
+      "service_role"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_open_period_for",
+    "args": "p_book uuid, p_date date",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261109120000_mfin_ar_invoice_post_and_edit_draft.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_opening_balance_status",
+    "args": "p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_IMPORT"
+    ],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930236000_mfin_go_live.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_org_entitled",
+    "args": "p_organization_id bigint",
+    "returns": "boolean",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930235000_mfin_security_hardening.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_org_of_ap_invoice",
+    "args": "\"p_ap_invoice_id\" \"uuid\"",
+    "returns": "bigint",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_org_of_ar_invoice",
+    "args": "\"p_ar_invoice_id\" \"uuid\"",
+    "returns": "bigint",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_org_of_chart_of_accounts",
+    "args": "\"p_chart_of_accounts_id\" \"uuid\"",
+    "returns": "bigint",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_org_of_fiscal_calendar",
+    "args": "\"p_fiscal_calendar_id\" \"uuid\"",
+    "returns": "bigint",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_org_of_fiscal_year",
+    "args": "\"p_fiscal_year_id\" \"uuid\"",
+    "returns": "bigint",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_org_of_legal_entity",
+    "args": "\"p_legal_entity_id\" \"uuid\"",
+    "returns": "bigint",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated",
+      "service_role"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_org_of_payment_allocation",
+    "args": "\"p_payment_id\" \"uuid\", \"p_ap_invoice_id\" \"uuid\"",
+    "returns": "bigint",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_org_of_project_budget",
+    "args": "p_project_budget_id uuid",
+    "returns": "bigint",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261015120000_mfin_project_hierarchy_type_budgets.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_org_of_receipt_allocation",
+    "args": "\"p_receipt_id\" \"uuid\", \"p_ar_invoice_id\" \"uuid\"",
+    "returns": "bigint",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_org_of_tax_rate",
+    "args": "\"p_tax_category_id\" \"uuid\", \"p_tax_jurisdiction_id\" \"uuid\"",
+    "returns": "bigint",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_org_of_tax_regime",
+    "args": "\"p_tax_regime_id\" \"uuid\"",
+    "returns": "bigint",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_org_today",
+    "args": "p_organization_id bigint",
+    "returns": "date",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c16_2_01_org_today_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_peek_ar_invoice_number",
+    "args": "p_legal_entity_id uuid, p_accounting_period_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_INVOICE"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "migration",
+    "defined_in": "20261108100000_mfin_ar_invoice_number_peek.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_period_for_date",
+    "args": "p_book uuid, p_date date",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_period_of_org",
+    "args": "p_period uuid",
+    "returns": "table (organization_id bigint, period_name text, status_code text, start_date date, end_date date, book_ids uuid[])",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930236000_mfin_go_live.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_post_ar_invoice",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_INVOICE"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "migration",
+    "defined_in": "20261109120000_mfin_ar_invoice_post_and_edit_draft.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_post_credit_note",
+    "args": "p_kind text, p_id uuid",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_post_credit_note_on_commit",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_post_document",
+    "args": "p_kind text, p_id uuid",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930231000_mfin_gl_posting.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_post_held_before_allocation",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261109130000_mfin_held_invoice_settlement_guards.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_post_held_invoice",
+    "args": "p_invoice_id uuid",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261109120000_mfin_ar_invoice_post_and_edit_draft.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_post_on_commit",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261109111000_mfin_ar_invoice_held_create.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_post_opening_balances",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_PERIOD"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "migration",
+    "defined_in": "20261013190000_mfin_fiscal_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_post_pending_documents",
+    "args": "",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BATCH"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "migration",
+    "defined_in": "20261007210000_uuid_native_mfin.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_post_pending_for_organization",
+    "args": "p_organization_id bigint",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930231000_mfin_gl_posting.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_posting_batch_json",
+    "args": "p_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_jb_01_batch_review_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_privileged_orgs",
+    "args": "p_interface_codes text[], p_privilege_code text DEFAULT 'READ'::text",
+    "returns": "bigint[]",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261007210000_uuid_native_mfin.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_project_lifecycle",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930239100_mfin_project_lifecycle.sql",
+    "grants": [
+      "service_role"
+    ],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_project_status_for_stage",
+    "args": "p_stage text",
+    "returns": "text",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930239100_mfin_project_lifecycle.sql",
+    "grants": [
+      "authenticated",
+      "service_role"
+    ],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_provision_organization_defaults",
+    "args": "p_organization_id bigint, p_actor uuid, p_template text default 'SIMPLE_IT_CONSULTING'",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261015100000_mfin_s3_onboarding_naming_demo.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_provision_simple_consulting",
+    "args": "\"p_legal_entity_id\" \"uuid\", \"p_country_code\" \"text\" DEFAULT 'US'::\"text\"",
+    "returns": "\"jsonb\"",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_COA",
+      "MFIN_ADM_CODELIST",
+      "MFIN_ADM_ENTITY",
+      "MFIN_ADM_PAYTERM",
+      "MFIN_ADM_SEQUENCE"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated",
+      "service_role"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_purge_demo_data",
+    "args": "p_organization_id bigint",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261015100000_mfin_s3_onboarding_naming_demo.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_query_date",
+    "args": "p_query jsonb, p_key text",
+    "returns": "date",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930232000_mfin_reporting_and_dashboard.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_raise",
+    "args": "p_error_code text, p_context jsonb default '{}'::jsonb",
+    "returns": "void",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_p2_01_error_catalogue_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_read_org",
+    "args": "p_interface text",
+    "returns": "bigint",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [
+      "READ"
+    ],
+    "source": "migration",
+    "defined_in": "20261007210000_uuid_native_mfin.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_recompute_ap_invoice_settlement",
+    "args": "\"p_ap_invoice_id\" \"uuid\"",
+    "returns": "\"void\"",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_recompute_ar_invoice_settlement",
+    "args": "\"p_ar_invoice_id\" \"uuid\"",
+    "returns": "\"void\"",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_recon_ref_tokens",
+    "args": "p_text text",
+    "returns": "text[]",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c11_01_matching_engine_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_recon_snapshot_hash",
+    "args": "p_snapshot jsonb",
+    "returns": "text",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c12_01_recon_workflow_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_recon_words",
+    "args": "p_text text",
+    "returns": "text[]",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c11_01_matching_engine_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_refuse_held_credit_note",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261109130000_mfin_held_invoice_settlement_guards.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_reopen_period",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_PERIOD"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "migration",
+    "defined_in": "20261013190000_mfin_fiscal_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_report_export",
+    "args": "p_report_key text, p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BANK_RECON",
+      "MFIN_RPT_AP",
+      "MFIN_RPT_AR",
+      "MFIN_RPT_BS",
+      "MFIN_RPT_IS",
+      "MFIN_RPT_MARGIN",
+      "MFIN_RPT_TB"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c13b_01_export_header_period_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_request_claim",
+    "args": "p_rpc text, p_key uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930239000_mfin_master_data_integrity.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_request_complete",
+    "args": "p_rpc text, p_key uuid, p_result jsonb",
+    "returns": "void",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930239000_mfin_master_data_integrity.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_request_key",
+    "args": "p_payload jsonb",
+    "returns": "uuid",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930239000_mfin_master_data_integrity.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_resolve_book",
+    "args": "p_organization_id bigint, p_book_code text",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261013200000_mfin_ledger_function_audit_hardening.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_reverse_journal",
+    "args": "p_journal_entry_id uuid, p_date date, p_actor uuid, p_reason text",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_reverse_journal_entry",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_JOURNAL"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "migration",
+    "defined_in": "20260930236000_mfin_go_live.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_review_posting_batch",
+    "args": "p_batch_id uuid, p_outcome text, p_note text default null",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ACC_BATCH"
+    ],
+    "privileges_checked": [
+      "APPROVE"
+    ],
+    "source": "proposal",
+    "defined_in": "mfin_p6_01_posting_batch_review_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_rollover_fiscal_calendar",
+    "args": "p_fiscal_calendar_id uuid, p_actor uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261013190000_mfin_fiscal_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_run_report",
+    "args": "p_report_key text, p_query jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_RPT_AP",
+      "MFIN_RPT_AR",
+      "MFIN_RPT_BS",
+      "MFIN_RPT_IS",
+      "MFIN_RPT_MARGIN",
+      "MFIN_RPT_TB"
+    ],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930232000_mfin_reporting_and_dashboard.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_save_fx_rate",
+    "args": "p_organization_id bigint, p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_SETUP"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "41_currency_legal_entity_foundation_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_service_item_guard",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930239000_mfin_master_data_integrity.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_settlement_amount",
+    "args": "\"p_raw\" \"text\", \"p_label\" \"text\"",
+    "returns": "numeric",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_settlement_guard",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930239000_mfin_master_data_integrity.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_setup_organization",
+    "args": "p_template text default 'SIMPLE_IT_CONSULTING'",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_COA",
+      "MFIN_ADM_CODELIST",
+      "MFIN_ADM_ENTITY",
+      "MFIN_ADM_PAYTERM",
+      "MFIN_ADM_SEQUENCE"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "migration",
+    "defined_in": "20261015100000_mfin_s3_onboarding_naming_demo.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_setup_status",
+    "args": "",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_ENTITY"
+    ],
+    "privileges_checked": [
+      "CREATE"
+    ],
+    "source": "migration",
+    "defined_in": "20261007210000_uuid_native_mfin.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_soft_close_period",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_ADM_PERIOD"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "migration",
+    "defined_in": "20261013190000_mfin_fiscal_lifecycle.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_system_actor",
+    "args": "p_organization_id bigint",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261007210000_uuid_native_mfin.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_tmp_route_policy_expr",
+    "args": "p_expr text",
+    "returns": "text",
+    "security_definer": false,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20260930235000_mfin_security_hardening.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_unallocate_payment",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MO_PAYMENT"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_unallocate_receipt",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_PAYMENT"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_update_ap_invoice",
+    "args": "\"p_invoice_id\" \"uuid\", \"p_patch\" \"jsonb\"",
+    "returns": "\"uuid\"",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MO_INVOICE"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_update_ap_invoice_unpaid",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MO_INVOICE"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "migration",
+    "defined_in": "20261109160000_mfin_ap_invoice_update_unpaid.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_update_ar_invoice",
+    "args": "\"p_invoice_id\" \"uuid\", \"p_patch\" \"jsonb\"",
+    "returns": "\"uuid\"",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_INVOICE"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "live-structure-snapshot",
+    "defined_in": "10_functions_triggers_and_views.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "live-structure-snapshot",
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_update_ar_invoice_draft",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_INVOICE"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "migration",
+    "defined_in": "20261109120000_mfin_ar_invoice_post_and_edit_draft.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_vendor_statement",
+    "args": "p_vendor_id uuid, p_date_from date default null, p_date_to date default current_date",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MO_STATEMENT"
+    ],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "mfin_c9_01_vendor_statement_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_void_ap_invoice",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MO_INVOICE"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_void_ar_invoice",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_INVOICE"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_void_credit_note",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_INVOICE",
+      "MFIN_MO_INVOICE"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_void_invoices",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "20261111092000_bulk_selected_decisions_PROPOSED.sql",
+    "grants": [
+      "authenticated"
+    ],
+    "seen_in": [
+      "migration",
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_void_payment",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MO_PAYMENT"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_void_receipt",
+    "args": "p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_MI_PAYMENT"
+    ],
+    "privileges_checked": [
+      "UPDATE"
+    ],
+    "source": "migration",
+    "defined_in": "20260930233000_mfin_document_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_write_journal",
+    "args": "p_org bigint, p_book uuid, p_date date, p_number text, p_module text, p_source_type text, p_description text, p_lines jsonb, p_actor uuid, p_is_adjustment boolean default false",
+    "returns": "uuid",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261013190000_mfin_fiscal_lifecycle.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_mfin_write_org",
+    "args": "p_interface text, p_privilege text",
+    "returns": "bigint",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "migration",
+    "defined_in": "20261007210000_uuid_native_mfin.sql",
+    "grants": [],
+    "seen_in": [
+      "migration"
+    ]
+  },
+  {
+    "function": "mfin.fn_state_tax_estimate",
+    "args": "p_employee_id uuid, p_gross numeric, p_as_of date default current_date",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_PAYROLL_STATUTORY",
+      "WFO_HR_EMP_TAX"
+    ],
+    "privileges_checked": [
+      "READ"
+    ],
+    "source": "proposal",
+    "defined_in": "60_mfin_wage_tax_rules_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_wage_tax_rule_approve",
+    "args": "p_organization_id bigint, p_rule_id uuid",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_PAYROLL_STATUTORY"
+    ],
+    "privileges_checked": [
+      "APPROVE"
+    ],
+    "source": "proposal",
+    "defined_in": "60_mfin_wage_tax_rules_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_wage_tax_rule_freeze",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [
+      "DELETE"
+    ],
+    "source": "proposal",
+    "defined_in": "60_mfin_wage_tax_rules_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_wage_tax_rule_json",
+    "args": "p_rule mfin.wage_tax_rule",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "60_mfin_wage_tax_rules_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_wage_tax_rule_save",
+    "args": "p_organization_id bigint, p_rule_id uuid, p_payload jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_PAYROLL_STATUTORY"
+    ],
+    "privileges_checked": [
+      "CREATE",
+      "UPDATE"
+    ],
+    "source": "proposal",
+    "defined_in": "60_mfin_wage_tax_rules_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_wage_tax_rules_list",
+    "args": "p_organization_id bigint, p_filters jsonb default '{}'::jsonb",
+    "returns": "jsonb",
+    "security_definer": true,
+    "interface_codes": [
+      "MFIN_PAYROLL_STATUTORY"
+    ],
+    "privileges_checked": [
+      "READ"
+    ],
+    "source": "proposal",
+    "defined_in": "60_mfin_wage_tax_rules_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_wage_tax_session",
+    "args": "p_organization_id bigint, p_interface text[], p_privilege text, p_what text",
+    "returns": "void",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "60_mfin_wage_tax_rules_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  },
+  {
+    "function": "mfin.fn_wage_tax_slab_insert_guard",
+    "args": "",
+    "returns": "trigger",
+    "security_definer": true,
+    "interface_codes": [],
+    "privileges_checked": [],
+    "source": "proposal",
+    "defined_in": "60_mfin_wage_tax_rules_PROPOSED.sql",
+    "grants": [],
+    "seen_in": [
+      "proposal"
+    ]
+  }
+]
